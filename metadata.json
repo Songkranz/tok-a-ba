@@ -1,0 +1,6 @@
+{
+  "name": "Purple Gold Game Lobby & Controls Customizer",
+  "description": "A full-screen responsive game lobby with an interactive start menu, character selection, audio options, dynamic 2D canvas gameplay, and fully customizable keyboard and mobile touch controls styled in luxury royal purple and metallic gold.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
